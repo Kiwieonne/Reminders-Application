@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reminders</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="app">
+      <div class="header">
+        <div class="title">Reminders</div>
+        <button class="icon-btn" id="clearCompletedBtn" type="button" title="Clear completed">
+          Clear
+        </button>
+      </div>
+
+      <form id="addForm" class="add" autocomplete="off">
+        <input
+          id="reminderInput"
+          type="text"
+          placeholder="Add a reminder…"
+          aria-label="Add a reminder"
+          required
+        />
+        <button id="addBtn" type="submit">Add</button>
+      </form>
+
+      <div class="list" id="list" role="list"></div>
+      <div class="empty" id="emptyState">No reminders yet.</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
